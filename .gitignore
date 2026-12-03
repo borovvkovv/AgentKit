@@ -53,3 +53,6 @@ venv/
 
 # Go
 go.sum.tmp
+
+# Projects (each project is a separate repository)
+cases/

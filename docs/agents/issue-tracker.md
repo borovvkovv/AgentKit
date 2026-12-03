@@ -2,6 +2,14 @@
 
 Issues and specs for this repo live as GitHub issues. Use the `gh` CLI for all operations.
 
+## Project repositories
+
+AgentKit tracks its own work in `borovvkovv/AgentKit`. Each project is a separate repository
+and tracks its own issues.
+
+Run `gh` inside the target repository. From AgentKit, pass `--repo <owner>/<repo>` to
+`gh issue` commands, because `gh` infers AgentKit from the remote.
+
 ## Conventions
 
 - **Create an issue**: `gh issue create --title "..." --body "..."`. Use a heredoc for multi-line bodies.
