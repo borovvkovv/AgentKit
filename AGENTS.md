@@ -53,6 +53,11 @@ Follow `writing-for-agents` to write a new skill.
 `ask-matt` is the router. Read `.agents/skills/ask-matt/SKILL.md` before you pick a skill or
 a flow.
 
+## Pull requests
+
+The repo owner (a human) approves and merges pull requests. An agent opens the pull request
+and stops there. Only an explicit comment from the owner approves a pull request.
+
 ## Agent skills
 
 ### Issue tracker

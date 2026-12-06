@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PR merge gate",
+    "description": "Asks for approval before a gh pr merge or git push shell command.",
+    "detail": "docs/DETAIL.md"
+  }
+}

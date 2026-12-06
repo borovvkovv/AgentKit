@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Защита слияния PR",
+    "description": "Запрашивает подтверждение перед shell-командой gh pr merge или git push.",
+    "detail": "docs/DETAIL.md"
+  }
+}
